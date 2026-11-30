@@ -30,14 +30,16 @@
   <meta name="twitter:description" content="Software engineer in Kingston, Jamaica building full-stack web and mobile apps, APIs and security tools." />
   <meta name="twitter:image" content="https://rajaedev.space/assets/og-image.jpg" />
 
+  <link rel="preload" href="/assets/fonts/nunito-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
 
   <!-- Inlined from assets/site.css by tools/inline-css.py: edit that file, then run the script -->
   <style>
 /*
  * Dark and plain, one blue accent. Bander for display (Fraunces, then Georgia, when it isn't installed),
- * Helvetica Neue for everything else. Spacing runs on 4px steps.
- * Radii nest: cards 20 > controls 12 > tiles 10.
+ * Nunito Sans for everything else. Spacing runs on 4px steps.
+ * Corners: cards 14, images 10 to 12, buttons and nav links fully round.
  */
+@font-face { font-family: 'Nunito Sans'; font-style: normal; font-weight: 200 1000; font-display: swap; src: url(/assets/fonts/nunito-sans-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 
 :root {
   --bg: #101114;
@@ -50,12 +52,12 @@
   --accent: #1793d1;
   --accent-text: #4fb0e3;
   --accent-ink: #ffffff;
-  --font: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font: 'Nunito Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
   --display: 'Bander', 'Fraunces', Georgia, serif;
   --gutter: 20px;
   --width: 960px;
-  --r: 20px;
-  --r-control: 12px;
+  --r: 14px;
+  --r-pill: 999px;
   --r-tile: 10px;
   --ease: cubic-bezier(0.215, 0.61, 0.355, 1);
 }
@@ -78,7 +80,7 @@ h1, h2, h3, p, ul, dl, dd { margin: 0; }
 .nav-inner { max-width: var(--width); margin: auto; padding: 14px var(--gutter); display: flex; justify-content: space-between; align-items: center; }
 .brand { font-size: 20px; line-height: 1.3; }
 .nav-links { display: flex; gap: 4px; font-size: 15px; font-weight: 600; color: var(--muted); }
-.nav-links a { padding: 6px 12px; border-radius: var(--r-tile); transition: color .15s var(--ease), background-color .15s var(--ease); }
+.nav-links a { padding: 6px 12px; border-radius: var(--r-pill); transition: color .15s var(--ease), background-color .15s var(--ease); }
 .nav-links a:hover { color: var(--ink); }
 .nav-links a.active, .nav-links a[aria-current="page"] { color: var(--ink); background: var(--surface-2); }
 .menu-btn { display: none; align-items: center; justify-content: center; width: 40px; height: 40px; padding: 0; background: none; border: 1px solid var(--line); border-radius: 50%; color: var(--ink); cursor: pointer; transition: transform .09s ease-out; }
@@ -121,7 +123,7 @@ h1, h2, h3, p, ul, dl, dd { margin: 0; }
 .socials a:active { transform: scale(0.92); }
 .socials a:hover { color: var(--ink); background: var(--surface-2); }
 .cta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 32px; }
-.btn { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 20px; border-radius: var(--r-control); font-size: 16px; font-weight: 700; border: 1px solid var(--line); background: var(--surface); transition: border-color .15s var(--ease), background-color .15s var(--ease), transform .09s ease-out; }
+.btn { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 20px; border-radius: var(--r-pill); font-size: 16px; font-weight: 700; border: 1px solid var(--line); background: var(--surface); transition: border-color .15s var(--ease), background-color .15s var(--ease), transform .09s ease-out; }
 .btn:active { transform: scale(0.97); }
 .btn .icon { font-size: 18px; }
 .btn:hover { border-color: var(--muted); }
@@ -204,7 +206,7 @@ a.edu-item:active { transform: scale(0.97); }
 .feature li::marker { color: var(--muted); }
 .feature .pick-stack { margin-bottom: 8px; }
 .shots { display: flex; gap: 8px; justify-content: center; }
-.shots img { width: 150px; height: auto; aspect-ratio: 420 / 909; border-radius: var(--r-tile); background: var(--surface-2); }
+.shots img { width: 150px; height: auto; aspect-ratio: 420 / 909; border-radius: 12px; background: var(--surface-2); }
 @media (max-width: 480px) { .shots img { width: calc(50% - 4px); } }
 
 .items { display: grid; gap: 8px; }
@@ -232,7 +234,7 @@ a.edu-item:active { transform: scale(0.97); }
 
 /* Suggestion pointing at the Interactive version link (menu button on phones) */
 .nav-inner { position: relative; }
-.nav-tip { position: absolute; top: calc(100% - 4px); right: var(--gutter); display: flex; align-items: center; gap: 4px; padding: 6px 6px 6px 14px; border-radius: var(--r-control); background: var(--accent); color: var(--accent-ink); font-size: 14px; line-height: 20px; font-weight: 700; white-space: nowrap; }
+.nav-tip { position: absolute; top: calc(100% - 4px); right: var(--gutter); display: flex; align-items: center; gap: 4px; padding: 6px 6px 6px 14px; border-radius: var(--r-pill); background: var(--accent); color: var(--accent-ink); font-size: 14px; line-height: 20px; font-weight: 700; white-space: nowrap; }
 .nav-tip[hidden] { display: none; }
 .nav-tip::before { content: ''; position: absolute; top: -5px; right: 64px; width: 10px; height: 10px; background: var(--accent); transform: rotate(45deg); }
 .nav-tip button { display: inline-grid; place-items: center; width: 24px; height: 24px; padding: 0; border: 0; border-radius: 50%; background: none; color: inherit; cursor: pointer; font-size: 14px; }
