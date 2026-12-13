@@ -65,6 +65,67 @@ project estore_trust {
        .. "checks behind it"
 }
 
+project lumeslot {
+  name    "LumeSlot"
+  tag     "Book local pros across Jamaica"
+  text    "A booking marketplace for anyone"
+       .. "who works by appointment. Clients"
+       .. "find nearby pros and book in"
+       .. "seconds, and pros run their"
+       .. "business from one link."
+  feature "Clients book without making an"
+       .. "account"
+  feature "Pros manage services, schedules"
+       .. "and deposits"
+  feature "Two people can never book the"
+       .. "same slot"
+  feature "Find pros near you on a feed or"
+       .. "map"
+  stack   [SvelteKit, TypeScript]
+       .. [PostgreSQL, Supabase]
+  link    "Open LumeSlot"
+       "https://lumeslot.vercel.app"
+  shot    lumeslot-home
+       "LumeSlot home screen: book"
+       .. "appointments online across"
+       .. "Jamaica"
+  shot    lumeslot-pro
+       "LumeSlot page for professionals:"
+       .. "fill your calendar from one"
+       .. "booking link"
+}
+
+project cmu_spartan {
+  name    "CMU Spartan"
+  tag     "A campus app for CMU students"
+  text    "News, events, exam dates, the bus"
+       .. "route and a directory for"
+       .. "Caribbean Maritime University,"
+       .. "with an AI assistant that answers"
+       .. "from the university’s own"
+       .. "documents."
+  feature "Answers come only from CMU’s"
+       .. "handbook, website and help desk"
+  feature "Replies stream in as they’re"
+       .. "written"
+  feature "Exam timetable searchable by"
+       .. "course, room or day"
+  feature "Exam and academic dates export"
+       .. "to your calendar"
+  stack   [Next.js, TypeScript]
+       .. [PostgreSQL, LLM API]
+  link    "Open CMU Spartan"
+       "https://cmu-spartan.vercel.app"
+  shot    cmuspartan-home
+       "CMU Spartan home screen showing"
+       .. "the current semester and quick"
+       .. "links"
+  shot    cmuspartan-ask
+       "Spartan answering when final"
+       .. "exams end, from CMU’s own"
+       .. "documents"
+}
+
 project chichi_bus {
   name    "Chichi Bus"
   tag     "When is the next JUTC bus?"
