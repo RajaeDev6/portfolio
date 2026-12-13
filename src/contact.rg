@@ -4,11 +4,10 @@ module contact
 title "Contact"
 
 contact me {
-  text    "Open to junior software engineer"
-       .. "and SOC analyst roles,"
-       .. "Summer 2027 internships and"
-       .. "freelance work, in Jamaica or abroad."
-       .. "Feel free to reach out."
+  text    "Open to full stack and backend"
+       .. "engineering roles, internships"
+       .. "and freelance work. Feel free to"
+       .. "reach out."
   button  "Email me" -> mail
   button  "GitHub"
        -> "https://github.com/RajaeDev6"

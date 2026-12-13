@@ -12,18 +12,17 @@ module about
 
 profile rajae {
   name    "Rajae Givans"
-  role    "Cybersecurity and software"
-       .. "engineering student, based in"
+  role    "Full stack engineer based in"
        .. "Kingston, Jamaica."
-  bio     "I build and deploy full-stack web"
-       .. "apps, mobile apps and APIs in"
-       .. "TypeScript, Go and Python, with a"
-       .. "focus on backend development,"
-       .. "secure design and AI features"
-       .. "built on LLM APIs. I’ve shipped"
-       .. "production features as a software"
-       .. "engineer intern and contributed to"
-       .. "open source."
+  bio     "I build web apps and APIs end to"
+       .. "end in TypeScript, Next.js and"
+       .. "PostgreSQL, with AI features on"
+       .. "LLM APIs and automation that runs"
+       .. "on its own. I study cyber"
+       .. "security, so I design with it in"
+       .. "mind. I’ve shipped features as a"
+       .. "software engineer intern and"
+       .. "contributed to open source."
   button  "See my projects" -> :e projects
   button  "Email me" -> mail
   social  github
